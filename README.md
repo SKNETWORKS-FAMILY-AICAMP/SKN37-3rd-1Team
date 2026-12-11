@@ -6,9 +6,6 @@
 > **프로젝트 목적**  
 > 외국인 관광객과 한국 음식에 익숙하지 않은 사용자가 메뉴판 이미지를 인식하고, 한국 음식의 메뉴명·설명·식재료·알레르기·조리 정보 등을 다국어로 이해하고 주문 문장을 준비할 수 있도록 지원하는 AI 서비스다.
 
-> **최종 제출본:** `TableMate_AI_final.zip` (2026-12-11)  
-> 팀 통합본(2026-12-11 수정, `docs/PATCH_2026-12-11.md`)에 LangGraph 최신 코어를 합친 버전이다. 이 README 의 테스트 결과는 모두 이 최종본에서 확인한 값이다.
-
 ---
 
 ## 목차
@@ -227,6 +224,9 @@ RAG Document 수     = 800 + 1,564 + 1,156 = 3,520
 | 설정 | `src/config/`, `config/menu_aliases.yaml`, `.env` | 경로, 언어, 모델, 메뉴 표기 사전 |
 
 ### 3.3 LangGraph 워크플로우 (바깥 그래프)
+
+<img width="1519" height="1332" alt="image" src="https://github.com/user-attachments/assets/b7c06a3b-8038-4ec5-b357-2e0856bbac75" />
+
 
 통합 Graph는 요청을 다음 노드로 분기한다.
 
