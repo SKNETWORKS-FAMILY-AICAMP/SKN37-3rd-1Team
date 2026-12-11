@@ -1,3 +1,0 @@
-# 선택 설치 — VISION_ENGINE=easyocr (PC 에서 돌아가는 OCR) 를 쓸 때만 필요합니다.
-# PyTorch 가 함께 설치되어 용량이 큽니다 (수 GB). 처음 실행할 때 인식 모델을 내려받습니다.
-easyocr==1.7.2
