@@ -33,36 +33,8 @@ TableMate AI는 다음 기능을 하나의 서비스로 통합한다.
 - **주문 문장 생성:** 선택한 메뉴·수량·요청사항·알레르기를 바탕으로 직원에게 보여 줄 한국어 주문 문장을 만든다. 실제 주문 전송이나 결제는 수행하지 않는다.
 
 ### 주요 기능 흐름
+<img width="1146" height="1294" alt="image" src="https://github.com/user-attachments/assets/33c52258-2442-4e0c-9f97-8b2fce66e3e8" />
 
-```text
-메뉴판 이미지 / 사용자 질문
-          │
-          ▼
-     사용자 UI
-          │
-     ┌────┴─────┐
-     ▼          ▼
- Menu Vision  ChatAdapter
-     │          │
-     ▼          ▼
- 음식 Catalog  Request Normalization
-     └────┬─────┘
-          ▼
-    LangGraph Workflow
-          │
-  ┌───────┼────────┐
-  ▼       ▼        ▼
-Vision   RAG Core  Order
-          │
-          ▼
-  검색 및 근거 확인
-          │
-          ▼
-      LLM 답변
-          │
-          ▼
-    답변 및 출처 표시
-```
 
 ---
 
