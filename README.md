@@ -316,9 +316,7 @@ UI는 8개 언어를 지원한다. LangGraph 코어는 한국어·영어·일본
 
 ### 4.6 API Key 및 보안
 
-실제 API Key는 소스 코드에 직접 작성하지 않고 `.env` 환경변수로 관리한다. 제출 ZIP에는 `.env` 가 들어 있지 않고 `.env.example` 만 있다.
-
-`.env.example`을 복사해 `.env`를 만들고, 실제 키를 입력한다.
+실제 API Key는 소스 코드에 직접 작성하지 않고 `.env` 환경변수로 관리한다.
 
 ```dotenv
 OPENAI_API_KEY=발급받은_API_KEY
