@@ -166,17 +166,8 @@ RAG Document 수     = 800 + 1,564 + 1,156 = 3,520
 
 `src/langgraph_core/graph.py` 의 코어는 노드 8개로 이루어진다. 흐름도는 `docs/langgraph/workflow.md` 에 있다.
 
-```text
-classify ──┬─> reply ───────────────────────────────> 끝   (범위 밖·지원 안 함·빈 질문)
-           └─> extract_dish ─┬─> code ─────┬───────> 끝   (이름·주문·맵기 목록·조건 검색)
-                             │             └─> finalize
-                             ├─> compare ──┬─────────────────────────> 끝   (메뉴가 하나뿐이거나 한쪽 자료 없음)
-                             │             ├─> generate ─> finalize ─> 끝
-                             │             └─> reply
-                             ├─> search ───┬─> generate ─> finalize ─> 끝
-                             │             └─> reply       (근거 없음)
-                             └─> reply                     (메뉴를 특정할 수 없음)
-```
+<img width="1256" height="1086" alt="image" src="https://github.com/user-attachments/assets/140a824b-2986-437f-863c-e7399b87e4bb" />
+
 
 | 노드 | 하는 일 |
 |---|---|
