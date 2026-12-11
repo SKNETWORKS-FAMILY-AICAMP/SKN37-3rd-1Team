@@ -133,55 +133,7 @@ RAG Document 수     = 800 + 1,564 + 1,156 = 3,520
 ### 3.1 전체 구조
 
 시스템은 사용자 인터페이스, 입력 처리, 오케스트레이션, 검색·생성, 데이터 저장 계층으로 구성된다.
-
-```text
-[사용자 / 8개 언어 Web UI]
-             │
-             ▼
- [Streamlit app.py + web/index.html]
-             │
-       ┌─────┴─────────────┐
-       ▼                   ▼
- [Menu Vision]        [ChatAdapter]
- image / reader /          │
- matcher / Catalog         ▼
-       │            [Request Normalization]
-       └─────────────┬─────┘
-                     ▼
-           [LangGraph Workflow]
-          route / vision / core /
-              order / fallback
-                     │
-            ┌────────┼────────┐
-            ▼        ▼        ▼
-          Vision   RAG Core  Order
-                     │
-              classify / extract_dish
-                     │
-              menu-scoped retrieval
-                     │
-             Query Rewrite / optional
-                 Multi-Query
-                     │
-             ┌───────┴────────┐
-             ▼                ▼
-        Dense Search     Sparse Search
-         ChromaDB          Kiwi + BM25
-             └───────┬────────┘
-                     ▼
-                Weighted RRF
-                     │
-              Reranking / Filter
-                     │
-              Evidence Check
-                     │
-               LLM Answer
-                     │
-              Safety / Language
-                     │
-                     ▼
-              UI response + sources
-```
+<img width="1166" height="2446" alt="image" src="https://github.com/user-attachments/assets/365286cb-a1ed-45e1-a805-8176c4b2c815" />
 
 ### 3.2 주요 모듈
 
