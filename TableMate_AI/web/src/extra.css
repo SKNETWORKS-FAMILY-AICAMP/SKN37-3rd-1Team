@@ -1,0 +1,26 @@
+/* 원래 화면(original.css)에 더한 부분: 언어 선택, 상태 표시, 후보 확인 */
+.langs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.langs button{padding:11px 8px;background:white;color:inherit;border:1px solid var(--line);font-weight:500}
+.langs button.on{background:var(--g);color:white;border-color:var(--g)}
+.chip.info{background:#e6eef8;color:#274a73}
+.chip.plain{background:#eeeee9;color:#5f6a63}
+button.chip{border:0;font-weight:500;padding:6px 10px;border-radius:999px}
+.cand{border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0;background:#fffdf8}
+.kv{font-size:13px;margin:6px 0}
+.sub{font-size:13px;color:#68746c;margin:4px 0}
+.ko{font-weight:600}
+.bubble .line{display:block}
+.bubble .line+.line{margin-top:7px}
+.modal .row{flex-wrap:nowrap}
+@media(max-width:380px){.langs{gap:6px}}
+header strong,header button{white-space:nowrap}
+/* 본문만 스크롤한다: 머리말과 아래 탭은 제자리에 있고 가운데(main)만 움직인다.
+   Streamlit 은 화면을 '스크롤이 꺼진 틀'에 넣는다. 문서 전체를 스크롤하는 방식으로는 창보다 긴 화면의 아래쪽에 닿을 수 없다. */
+html,body{height:100%;overflow:hidden}
+.app{height:100vh;height:100dvh;min-height:0;display:flex;flex-direction:column}
+header{position:static;flex:none}
+main{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-bottom:28px}
+nav{position:static;transform:none;width:auto;flex:none}
+.composer,.stickybar{position:sticky;bottom:0;background:var(--bg)}
+.stickybar{padding:8px 0}
+@media(max-width:380px){main{padding-bottom:24px}}
