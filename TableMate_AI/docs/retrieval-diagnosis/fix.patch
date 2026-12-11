@@ -1,0 +1,68 @@
+--- a/rag/retriever.py
++++ b/rag/retriever.py
+@@ -59,9 +59,10 @@
+     _sparse.cache_clear()
+ 
+ 
+-def _dense(query):
++def _dense(query, menu_name: str = ""):
+     docs = []
+-    for doc, distance in load_vectorstore().similarity_search_with_score(query, k=DENSE_K):
++    scope = {'filter': {'menu_name': menu_name}} if menu_name else {}
++    for doc, distance in load_vectorstore().similarity_search_with_score(query, k=DENSE_K, **scope):
+         docs.append(Document(page_content=doc.page_content, id=doc.id,
+                              metadata={**doc.metadata, 'cosine_distance': float(distance)}))
+     return docs
+@@ -84,22 +85,34 @@
+             for i in sorted(scores, key=scores.get, reverse=True)]
+ 
+ 
+-def get_hybrid_retriever():
++def _sparse_hits(query, menu_name: str = ""):
++    sparse = get_sparse_retriever()
++    if not menu_name:
++        return sparse.invoke(query)
++    # Preserve the existing full-corpus BM25 statistics and scores. Select eligible
++    # documents BEFORE Top-K; filtering only the old Top-10 loses exact-menu evidence.
++    ranked = sparse.model_copy(update={"k": len(sparse.docs)}).invoke(query)
++    return [doc for doc in ranked if doc.metadata.get("menu_name") == menu_name][:SPARSE_K]
++
++
++def get_hybrid_retriever(menu_name: str = ""):
+     # Preserve invoke interface without relying on EnsembleRetriever's private score implementation.
+     from langchain_core.runnables import RunnableLambda
+-    return RunnableLambda(lambda q: _weighted_rrf([_dense(q), get_sparse_retriever().invoke(q)],
++    return RunnableLambda(lambda q: _weighted_rrf([_dense(q, menu_name), _sparse_hits(q, menu_name)],
+                                                  [DENSE_WEIGHT, SPARSE_WEIGHT]))
+ 
+ 
+-def retrieve_documents(query: str, search_type: str = 'hybrid', top_k: int = FINAL_K) -> list[Document]:
++def retrieve_documents(query: str, search_type: str = 'hybrid', top_k: int = FINAL_K,
++                       menu_name: str = '') -> list[Document]:
+     if not query.strip() or top_k <= 0:
+         raise ValueError('Query must be nonempty and top_k positive.')
++    menu_name = menu_name.strip()
+     if search_type == 'dense':
+-        docs = _dense(query)
++        docs = _dense(query, menu_name)
+     elif search_type == 'sparse':
+-        docs = get_sparse_retriever().invoke(query)
++        docs = _sparse_hits(query, menu_name)
+     elif search_type == 'hybrid':
+-        docs = get_hybrid_retriever().invoke(query)
++        docs = get_hybrid_retriever(menu_name).invoke(query)
+     else:
+         raise ValueError('search_type must be dense, sparse or hybrid.')
+     return docs[:top_k]
+--- a/rag/pipeline.py
++++ b/rag/pipeline.py
+@@ -271,7 +271,8 @@
+         retrieved_docs = retrieve_documents(
+             query=query,
+             search_type="hybrid",
+-            top_k=per_query_k
++            top_k=per_query_k,
++            menu_name=menu_name
+         )
+ 
+         ranked_lists.append(retrieved_docs)

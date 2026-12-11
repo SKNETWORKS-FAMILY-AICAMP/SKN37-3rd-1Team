@@ -1,0 +1,1773 @@
+{
+  "note": "Original .env was excluded without reading. Unchanged data and CSS/i18n/aliases hashes were asserted. Original archive filenames are A=tablemate_ai-2.zip, B=menu-vision-4.zip. Test migrations preserve all cases. Generated reports are not source behavior.",
+  "files": [
+    {
+      "path": ".env.example",
+      "status": "modified",
+      "sha256": "eb0c50847f9a517457ac30fc218849fcaf6da2413824076c7e28912510cee9c4",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "a1659e854acade3fe4eed1d49eaffa2b818bdab2cb79224eeda71954a84a873e"
+        },
+        {
+          "project": "B",
+          "sha256": "26b0b2f331449500b40f5667ca63a204938bf91b88ec0abe018025d783224b00"
+        }
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "status": "modified",
+      "sha256": "297019c3435e4177110e0b45252b6941af58fa681df4c98b36841f357105c91e",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "9fe7085f5fb3fc1192266da984886940eeead63c017c562b595a7488abcafa95"
+        },
+        {
+          "project": "B",
+          "sha256": "5bfc6e7c70c14719fbe7a055816ddc3fd5ee5f84dc5b01a9ed37330e07f524e7"
+        }
+      ]
+    },
+    {
+      "path": "README.md",
+      "status": "modified",
+      "sha256": "0d4c1754878ec47cc106479c42c3205813105cb94474bc325879d907a5ad4c36",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "3b141b260ba05e755611312c9938e57a961db340771b5229183daf0941917851"
+        },
+        {
+          "project": "B",
+          "sha256": "7f0881c6adb11a9bb908795f040ea6a86263344babcd708dc4c8b48158e57990"
+        }
+      ]
+    },
+    {
+      "path": "app.py",
+      "status": "modified",
+      "sha256": "ea977c02347dccf215c7542508f5334e0a2a0b5129e41bbcd788d0cbdf1f8a7a",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "5cd4dd850d1b2df3b1d52fda320de74e70e7f16ff1905bd50fbbbbfeb6f954a3"
+        }
+      ]
+    },
+    {
+      "path": "app_vision.py",
+      "status": "modified",
+      "sha256": "0974261255e223c48deed230425aa2154e077b49a8de4d402bc1ec26233df1aa",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "db52beadcad811eba92bc6cf1e5dabbd5ef248c75731ae4f9b9d55cb8320e2a0"
+        }
+      ]
+    },
+    {
+      "path": "config/menu_aliases.yaml",
+      "status": "unchanged",
+      "sha256": "9ea9098330ae45fd6a06de94d30345720904e1b4829e5607a4edcf7119fe5550",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "9ea9098330ae45fd6a06de94d30345720904e1b4829e5607a4edcf7119fe5550"
+        }
+      ]
+    },
+    {
+      "path": "data/preprocessed/COOKRCP01_preprocessed.csv",
+      "status": "unchanged",
+      "sha256": "455a67f92f92c60116158216ec567b793d461d4021cf268183c294bd561e7fad",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "455a67f92f92c60116158216ec567b793d461d4021cf268183c294bd561e7fad"
+        }
+      ]
+    },
+    {
+      "path": "data/preprocessed/aihub_menu_korean_clean.csv",
+      "status": "unchanged",
+      "sha256": "ca477c5c0828fe5667f780dd4411078b7bd2f761d123d930ea99cafcd85cb85d",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "ca477c5c0828fe5667f780dd4411078b7bd2f761d123d930ea99cafcd85cb85d"
+        }
+      ]
+    },
+    {
+      "path": "data/preprocessed/menu800.csv",
+      "status": "unchanged",
+      "sha256": "996ff2a5b75b52fd320485e05eb86ae93fd37575bf0ab45743d7c937ce45bd11",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "996ff2a5b75b52fd320485e05eb86ae93fd37575bf0ab45743d7c937ce45bd11"
+        }
+      ]
+    },
+    {
+      "path": "docs/ANALYSIS.md",
+      "status": "unchanged",
+      "sha256": "5a406903a50b8a03f353930ad3c3ba9036093eeb3bd5ec3f37fe8925fef064b7",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "5a406903a50b8a03f353930ad3c3ba9036093eeb3bd5ec3f37fe8925fef064b7"
+        }
+      ]
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "status": "added",
+      "sha256": "79a918e55912bff6d1d4cfad0bdca1b1a2c381e93e0fa6065a4b2c3f33279df2",
+      "originals": []
+    },
+    {
+      "path": "docs/BACKEND_ORIGINAL_README.md",
+      "status": "added",
+      "sha256": "3b141b260ba05e755611312c9938e57a961db340771b5229183daf0941917851",
+      "originals": []
+    },
+    {
+      "path": "docs/BROWSER_CHECK.md",
+      "status": "added",
+      "sha256": "61be46105f5ae4fd0afd081a059bb679572d431b8829303984dd425653e15719",
+      "originals": []
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "status": "unchanged",
+      "sha256": "b9ba87f29763ed714cdcec9a55fcadd36aea8ba182b956f47a2c6fbce772a177",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "b9ba87f29763ed714cdcec9a55fcadd36aea8ba182b956f47a2c6fbce772a177"
+        }
+      ]
+    },
+    {
+      "path": "docs/CHANGES.md",
+      "status": "unchanged",
+      "sha256": "831219f4bfd1310d6409afc200447bae3fe7b13057838854c7583c01fe9fb128",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "831219f4bfd1310d6409afc200447bae3fe7b13057838854c7583c01fe9fb128"
+        }
+      ]
+    },
+    {
+      "path": "docs/INTEGRATION.md",
+      "status": "added",
+      "sha256": "ea4a8d6dbd821f970eefa7e5344d966c9e6ac61c7fd31eae25752bfa850e6fcc",
+      "originals": []
+    },
+    {
+      "path": "docs/MERGE_NOTES.md",
+      "status": "unchanged",
+      "sha256": "26115488ac41592897b67b1ebe142e6f9296e1e618d4ea688688d076790c5745",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "26115488ac41592897b67b1ebe142e6f9296e1e618d4ea688688d076790c5745"
+        }
+      ]
+    },
+    {
+      "path": "docs/ORIGINAL_BACKEND_mock-report.json",
+      "status": "added",
+      "sha256": "02726eeead8f6369a54f34ea6e75c7130c106cabdeb4e167e95f7329894ad669",
+      "originals": []
+    },
+    {
+      "path": "docs/ORIGINAL_BACKEND_provenance.json",
+      "status": "added",
+      "sha256": "17e1bbbcb9b394299ca15d1f3cc1739e594ac6068d1444232741460a6ce392b8",
+      "originals": []
+    },
+    {
+      "path": "docs/TEST_RESULTS.md",
+      "status": "modified",
+      "sha256": "c4be0310002cb400cedbd8155d0d3235babd6d21ec56ec2ea771fe00bbe3deed",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "ffc9b9e1c8e5f69f25be68e459fae3a51f32134d71799edd95d9d1a065866c55"
+        }
+      ]
+    },
+    {
+      "path": "docs/VISION_ORIGINAL_README.md",
+      "status": "added",
+      "sha256": "7f0881c6adb11a9bb908795f040ea6a86263344babcd708dc4c8b48158e57990",
+      "originals": []
+    },
+    {
+      "path": "docs/cli-offline-results.json",
+      "status": "added",
+      "sha256": "aeea54458f9f1f199f68fb6248272630fa1bc2fd0c7653cd0c6d7298250c73ad",
+      "originals": []
+    },
+    {
+      "path": "docs/datasets.json",
+      "status": "added",
+      "sha256": "73679555d8ec2817a21c9d5b1f32cc8a9b322f7b7ecaec440d300465cd67d0c1",
+      "originals": []
+    },
+    {
+      "path": "docs/hosts-image.md",
+      "status": "unchanged",
+      "sha256": "6e3a76b4c3cf934347d9a344673b81c99a9ece46b5de6f558e978d16351074ca",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "6e3a76b4c3cf934347d9a344673b81c99a9ece46b5de6f558e978d16351074ca"
+        }
+      ]
+    },
+    {
+      "path": "docs/langgraph/workflow.md",
+      "status": "modified",
+      "sha256": "19199742b9987cf047cc6e9684a40d0f1837b719810e9df6217bc8a4b68f6dc5",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "892ac1e001953e845df88a01bd4477fd55170e56cecef77399808f8c77546f08"
+        }
+      ]
+    },
+    {
+      "path": "docs/langgraph/ßäÇßàÑßå╖ßäëßàóßå¿ßäæßàºßå╝ßäÇßàí.md",
+      "status": "unchanged",
+      "sha256": "69d9b1144e3533ec7595314b92390f27891dad5f6776a18a47ccb24f8c036dac",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "69d9b1144e3533ec7595314b92390f27891dad5f6776a18a47ccb24f8c036dac"
+        }
+      ]
+    },
+    {
+      "path": "docs/langgraph/ßäÇßà│ßäàßàóßäæßà│_ßäÆßà│ßäàßà│ßå╖ßäâßà⌐.png",
+      "status": "unchanged",
+      "sha256": "5e1b8590830334f12f318efc75859ff84de1c6002ced42522b7e014f264aa985",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "5e1b8590830334f12f318efc75859ff84de1c6002ced42522b7e014f264aa985"
+        }
+      ]
+    },
+    {
+      "path": "docs/langgraph/ßäÉßàªßäëßà│ßäÉßà│ßäÇßàºßå»ßäÇßà¬_LangGraph.md",
+      "status": "unchanged",
+      "sha256": "130df2025d7b1c89372a7045c0dd901a192f4d5351fe6223126307d5edbcf7e3",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "130df2025d7b1c89372a7045c0dd901a192f4d5351fe6223126307d5edbcf7e3"
+        }
+      ]
+    },
+    {
+      "path": "docs/langgraph/ßäÉßàªßäëßà│ßäÉßà│ßäÇßà¿ßäÆßà¼ßå¿_LangGraph.md",
+      "status": "unchanged",
+      "sha256": "0d59c838f1e0b7f91c3c836847c24599d7670c3faa1a3745696568f2e0488c6a",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "0d59c838f1e0b7f91c3c836847c24599d7670c3faa1a3745696568f2e0488c6a"
+        }
+      ]
+    },
+    {
+      "path": "docs/langgraph/ßäÉßà⌐ßå╝ßäÆßàíßå╕ßäçßà⌐ßå½_ßäÆßà│ßäàßà│ßå╖ßäâßà⌐.png",
+      "status": "unchanged",
+      "sha256": "30b73d87a2d07ed848ac28809cb2da3e19eccba2c378c7b0a5d927e4766115e1",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "30b73d87a2d07ed848ac28809cb2da3e19eccba2c378c7b0a5d927e4766115e1"
+        }
+      ]
+    },
+    {
+      "path": "docs/langgraph/ßäçßàºßå½ßäÇßàºßå╝ßäïßà╡ßäàßàºßå¿_LangGraph.md",
+      "status": "unchanged",
+      "sha256": "d592e3cc20c831e8f7ebdedc546a1124462ec43bebfdf14ac1b376b11c182d40",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "d592e3cc20c831e8f7ebdedc546a1124462ec43bebfdf14ac1b376b11c182d40"
+        }
+      ]
+    },
+    {
+      "path": "docs/langgraph/ßäîßà⌐ßå╝ßäÆßàíßå╕ßäæßàºßå╝ßäÇßàí_LLM.md",
+      "status": "unchanged",
+      "sha256": "5a3140312b40eb7fa1eecc6516b68801052957ca4dab8a07e75b1d91244065ef",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "5a3140312b40eb7fa1eecc6516b68801052957ca4dab8a07e75b1d91244065ef"
+        }
+      ]
+    },
+    {
+      "path": "docs/langgraph/ßäïßàíßäÅßà╡ßäÉßàªßå¿ßäÄßàÑ_LangGraph.md",
+      "status": "unchanged",
+      "sha256": "6ddadd0a2dd18f849c50c06445465db5bb3e90a848646a92995c3a1256330fe2",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "6ddadd0a2dd18f849c50c06445465db5bb3e90a848646a92995c3a1256330fe2"
+        }
+      ]
+    },
+    {
+      "path": "docs/langgraph/테스트결과_LangGraph.md",
+      "status": "added",
+      "sha256": "ee6b337c71858976475a6040a858c29dabfe6feec5d61cb5d1a8863f5e78bf75",
+      "originals": []
+    },
+    {
+      "path": "docs/pip-check.txt",
+      "status": "added",
+      "sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+      "originals": []
+    },
+    {
+      "path": "docs/retrieval-diagnosis/README.md",
+      "status": "unchanged",
+      "sha256": "df7ef88b0f493d6f4d2362dc69e053986c510d72cec82d3d0f2c23fad873d760",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "df7ef88b0f493d6f4d2362dc69e053986c510d72cec82d3d0f2c23fad873d760"
+        }
+      ]
+    },
+    {
+      "path": "docs/retrieval-diagnosis/after.md",
+      "status": "unchanged",
+      "sha256": "4df57ad144b98d27f986e423db612b1624c49038c8df467ab09b7103792512fe",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "4df57ad144b98d27f986e423db612b1624c49038c8df467ab09b7103792512fe"
+        }
+      ]
+    },
+    {
+      "path": "docs/retrieval-diagnosis/before.md",
+      "status": "unchanged",
+      "sha256": "656ceb310d93597399ad0825b6228f7eb4aa18b1918650de274868d45bf7b476",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "656ceb310d93597399ad0825b6228f7eb4aa18b1918650de274868d45bf7b476"
+        }
+      ]
+    },
+    {
+      "path": "docs/retrieval-diagnosis/fix.patch",
+      "status": "unchanged",
+      "sha256": "281c4acc27b032aa2ff2c55929823c0b1802f880962c70fdfffdfb5f4450f8a3",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "281c4acc27b032aa2ff2c55929823c0b1802f880962c70fdfffdfb5f4450f8a3"
+        }
+      ]
+    },
+    {
+      "path": "docs/test-results.xml",
+      "status": "modified",
+      "sha256": "1b7055e306e2386ac53ad0f7389fa1b97cf2621e12d756c31ac842943eb48fc6",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "af8e8bf003e1be891f45db783ca47afad9f7d2afa9b4be96af51a9209e744b07"
+        }
+      ]
+    },
+    {
+      "path": "docs/vision/CHANGELOG.md",
+      "status": "added",
+      "sha256": "b9ba87f29763ed714cdcec9a55fcadd36aea8ba182b956f47a2c6fbce772a177",
+      "originals": []
+    },
+    {
+      "path": "docs/vision/hosts-image.md",
+      "status": "added",
+      "sha256": "6e3a76b4c3cf934347d9a344673b81c99a9ece46b5de6f558e978d16351074ca",
+      "originals": []
+    },
+    {
+      "path": "docs/vision/vision.md",
+      "status": "added",
+      "sha256": "34e489c5c72303a1772e2ba98a06a72c13bbf4e3e0f116eb0097404a52544f70",
+      "originals": []
+    },
+    {
+      "path": "docs/vision/web.md",
+      "status": "added",
+      "sha256": "94eeb74ac2c88ad52bb71e79bdb81d65b51dbf57413ca047cdbf81240784d31b",
+      "originals": []
+    },
+    {
+      "path": "docs/vision.md",
+      "status": "modified",
+      "sha256": "c4b1d32deaee64589cb4e5afa1e858f7999d967bfd6f7f318f4c65b82e453759",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "34e489c5c72303a1772e2ba98a06a72c13bbf4e3e0f116eb0097404a52544f70"
+        }
+      ]
+    },
+    {
+      "path": "docs/web.md",
+      "status": "unchanged",
+      "sha256": "94eeb74ac2c88ad52bb71e79bdb81d65b51dbf57413ca047cdbf81240784d31b",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "94eeb74ac2c88ad52bb71e79bdb81d65b51dbf57413ca047cdbf81240784d31b"
+        }
+      ]
+    },
+    {
+      "path": "docs/workflow.mmd",
+      "status": "unchanged",
+      "sha256": "70cdf5fa04a39f7d43b3af0b79589186285ad53e204e3a813f648a9b6ea87299",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "70cdf5fa04a39f7d43b3af0b79589186285ad53e204e3a813f648a9b6ea87299"
+        }
+      ]
+    },
+    {
+      "path": "examples/__init__.py",
+      "status": "unchanged",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "examples/mock_services.py",
+      "status": "unchanged",
+      "sha256": "f61fa92cac3993d41d106b8e4c03a8e7fca105980a419b5ea2e35ea0e1a5f51b",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "f61fa92cac3993d41d106b8e4c03a8e7fca105980a419b5ea2e35ea0e1a5f51b"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/__init__.py",
+      "status": "unchanged",
+      "sha256": "0c3aa285b072a2a67e9ab93ff40bbcd3957f08d709c70c480c1ca2a80e2083f9",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "0c3aa285b072a2a67e9ab93ff40bbcd3957f08d709c70c480c1ca2a80e2083f9"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/catalog.py",
+      "status": "modified",
+      "sha256": "af952943e6a487ff2acccf2bbaab4474b78ca8d18836b91de8bf8ea9d4aaf050",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "45b3ec2cde9c53937b944620f979122b89571db070bb26823afb3355d3880e8b"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/cli.py",
+      "status": "unchanged",
+      "sha256": "41972c6062d56c9b2b00b7efac8a09042850b09f70a7c9991437049d447a1543",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "41972c6062d56c9b2b00b7efac8a09042850b09f70a7c9991437049d447a1543"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/evaluation.py",
+      "status": "unchanged",
+      "sha256": "0436dcd7ec4335ff1103e0a944c2061ec11f273d8ef0384529c0ddb47445af85",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "0436dcd7ec4335ff1103e0a944c2061ec11f273d8ef0384529c0ddb47445af85"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/handoff.py",
+      "status": "modified",
+      "sha256": "c5e95d14a8cf441512dc408b8cdaf457cf32d086815ff7218c01c65b67dfe397",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "b73add0fb777d84ca4c9935a1166a42dd688459b6a692435d927f220ec15ef2d"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/image.py",
+      "status": "unchanged",
+      "sha256": "35522bf8a5316da4f7a42d30bd5a0bc5dbdb9b0c1bc2610924fe631931d6b291",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "35522bf8a5316da4f7a42d30bd5a0bc5dbdb9b0c1bc2610924fe631931d6b291"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/layout.py",
+      "status": "unchanged",
+      "sha256": "5c063c2e1e4b59da1ffc7769b007e21df326226a667a02c05f1804bff1d0afaf",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "5c063c2e1e4b59da1ffc7769b007e21df326226a667a02c05f1804bff1d0afaf"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/matcher.py",
+      "status": "unchanged",
+      "sha256": "9e24364bcddd1dde244af2f6a5d6a6674261b8721940d514e9265a2eff4041ff",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "9e24364bcddd1dde244af2f6a5d6a6674261b8721940d514e9265a2eff4041ff"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/normalize.py",
+      "status": "unchanged",
+      "sha256": "07a342f7d1c6554a312417f8df64854d7166be88e2056ad96cb5aa78f62a4d4e",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "07a342f7d1c6554a312417f8df64854d7166be88e2056ad96cb5aa78f62a4d4e"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/photos.py",
+      "status": "unchanged",
+      "sha256": "8724f0ccc4dfba9c900d9fd7ce0b63dd2283867f5293facd258e709fee0381d5",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "8724f0ccc4dfba9c900d9fd7ce0b63dd2283867f5293facd258e709fee0381d5"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/pipeline.py",
+      "status": "unchanged",
+      "sha256": "34be8b0847d52b53997ef811a5d7a8726151c26b1d36496d48c3b608ce4bf46d",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "34be8b0847d52b53997ef811a5d7a8726151c26b1d36496d48c3b608ce4bf46d"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/prompts.py",
+      "status": "unchanged",
+      "sha256": "d0da4d85af9f53488898bb66fa2b1507f18bd83ec287a1441576edbd541b3e74",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "d0da4d85af9f53488898bb66fa2b1507f18bd83ec287a1441576edbd541b3e74"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/reader.py",
+      "status": "unchanged",
+      "sha256": "f96c0fadecbdbbc6168aa93d0da93cec60d2661cf77ce9a615c143475831d98e",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "f96c0fadecbdbbc6168aa93d0da93cec60d2661cf77ce9a615c143475831d98e"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/schema.py",
+      "status": "unchanged",
+      "sha256": "b8a4c2da273c60a71551f5417686d6375c1060e66361425552bb37d00a5b5c87",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "b8a4c2da273c60a71551f5417686d6375c1060e66361425552bb37d00a5b5c87"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/server.py",
+      "status": "modified",
+      "sha256": "d632340a228e4f1ddeef5be207030f51207b0ee9c9833e1011285ee2e1a5d70f",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "d227631bf751915599246af38c97e2899497f79a35e8f000b868fc29bab22fd7"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/service.py",
+      "status": "unchanged",
+      "sha256": "3a4156f5ede4b2071d98915710f4bd6cfcd538a65ac9ff130ca9aad727fcef1c",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "3a4156f5ede4b2071d98915710f4bd6cfcd538a65ac9ff130ca9aad727fcef1c"
+        }
+      ]
+    },
+    {
+      "path": "menuvision/settings.py",
+      "status": "modified",
+      "sha256": "2beba61ad05899fd3d52b1ace8ea56dae870159a6f57e8152242314a5242e725",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "259d60cdb647e17658d12da76cf00a0b0609f77b8cd1ccb167b04014a9c66203"
+        }
+      ]
+    },
+    {
+      "path": "models.py",
+      "status": "unchanged",
+      "sha256": "852206ba98492def2bc8d677d312b6e16e150eaa7200e13611e7fa4269e6a188",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "852206ba98492def2bc8d677d312b6e16e150eaa7200e13611e7fa4269e6a188"
+        }
+      ]
+    },
+    {
+      "path": "pytest.ini",
+      "status": "unchanged",
+      "sha256": "fd8996da167065ac8dc97e623bbd67a8a931e427aec40a565b86013f7a74e3b2",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "fd8996da167065ac8dc97e623bbd67a8a931e427aec40a565b86013f7a74e3b2"
+        },
+        {
+          "project": "B",
+          "sha256": "c993dd7bd048d7f9178a8409fedb903c828cc2ce7dcadb5987a79ed2f4bf3c98"
+        }
+      ]
+    },
+    {
+      "path": "rag/README.md",
+      "status": "unchanged",
+      "sha256": "3be650f02d0693cd2b18648b1ae7007e9c927988f1488a0d7ba85a2424af7e1f",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "3be650f02d0693cd2b18648b1ae7007e9c927988f1488a0d7ba85a2424af7e1f"
+        }
+      ]
+    },
+    {
+      "path": "rag/__init__.py",
+      "status": "unchanged",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "rag/corpus.py",
+      "status": "unchanged",
+      "sha256": "ea18758aba33fbb1bac3701faa457ac2b87d9c6c91b1df241cd9ddb7b772f6f0",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "ea18758aba33fbb1bac3701faa457ac2b87d9c6c91b1df241cd9ddb7b772f6f0"
+        }
+      ]
+    },
+    {
+      "path": "rag/filter_documents_by_score.py",
+      "status": "unchanged",
+      "sha256": "5da6006849a7fb1f774e6104a41e819c4582f0a47e7a1732aa5c8eca0f0b1380",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "5da6006849a7fb1f774e6104a41e819c4582f0a47e7a1732aa5c8eca0f0b1380"
+        }
+      ]
+    },
+    {
+      "path": "rag/loader.py",
+      "status": "modified",
+      "sha256": "d9b4a8a1c7174cb065b5287d0052731706139be72364dbe4be2063fbe251f465",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "9eef71a26b15b52138f5e181ccedf6479bfbc50a4ec027f741f4af7bab2759cc"
+        }
+      ]
+    },
+    {
+      "path": "rag/multi_query.py",
+      "status": "unchanged",
+      "sha256": "e45f088441475130118fe3cd0d420580bc61d4025ae1d7074170c302c90c85bc",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "e45f088441475130118fe3cd0d420580bc61d4025ae1d7074170c302c90c85bc"
+        }
+      ]
+    },
+    {
+      "path": "rag/pipeline.py",
+      "status": "unchanged",
+      "sha256": "d0167b363bbec6313f38f70877a8a1c41b67bec85cc938a4f27e579d5343c5f8",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "d0167b363bbec6313f38f70877a8a1c41b67bec85cc938a4f27e579d5343c5f8"
+        }
+      ]
+    },
+    {
+      "path": "rag/query_rewrite.py",
+      "status": "unchanged",
+      "sha256": "0afd0ef130cde8d284196eb2de6b953fc34b8de29f81799e77a7eddd384d8be0",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "0afd0ef130cde8d284196eb2de6b953fc34b8de29f81799e77a7eddd384d8be0"
+        }
+      ]
+    },
+    {
+      "path": "rag/rerank.py",
+      "status": "unchanged",
+      "sha256": "3a8861c021ef7cac06ae23245057f320cfab1efe859c11fd59d13e120e151a94",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "3a8861c021ef7cac06ae23245057f320cfab1efe859c11fd59d13e120e151a94"
+        }
+      ]
+    },
+    {
+      "path": "rag/retriever.py",
+      "status": "modified",
+      "sha256": "46293caa1357a70391ab764f11ba7e7e216ff12a210e81a0ef9b2efe8bf00eb9",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "77fa0d07306e86533c512783eea3e923dd45bd5e82371192f3fb4cd272847e38"
+        }
+      ]
+    },
+    {
+      "path": "rag/splitter.py",
+      "status": "unchanged",
+      "sha256": "3aebf12568a2485700ea93fd125596993b50ed5529fed088e0ba882a33c8fb69",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "3aebf12568a2485700ea93fd125596993b50ed5529fed088e0ba882a33c8fb69"
+        }
+      ]
+    },
+    {
+      "path": "rag/vectorstore.py",
+      "status": "modified",
+      "sha256": "bc7caea26eb3fd48c9b1d3658a18f6ba44883ae575140db36f6484210694bf88",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "5cd6b2f664f386a6d767c4d7b2eb83ccbcfe98899baf10f64d9bd5d94e473d2b"
+        }
+      ]
+    },
+    {
+      "path": "requirements-dev.txt",
+      "status": "added",
+      "sha256": "5669126056ac1cc8435b670249c21ca033cfb3a1bcf1207ad074c86621128334",
+      "originals": []
+    },
+    {
+      "path": "requirements-lock.txt",
+      "status": "modified",
+      "sha256": "08a549c71fbceb11006ae5553426fa7ccabfc1f135a7a917a9b9e9ce068f0fb2",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "c4933d2cfa0e301392e9a5752f02953f325fc467727157d87eb33dc88e3c02b8"
+        }
+      ]
+    },
+    {
+      "path": "requirements-ocr.txt",
+      "status": "unchanged",
+      "sha256": "45b4f9f1ddec60233fc40e337fbf23218cacc6d203dec5818259c66108efd829",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "45b4f9f1ddec60233fc40e337fbf23218cacc6d203dec5818259c66108efd829"
+        }
+      ]
+    },
+    {
+      "path": "requirements.txt",
+      "status": "modified",
+      "sha256": "a2c7b94f2204402e4a2ccf4e280252e0b6c3be58b55eaa12a23d5aa4d49f7537",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "2f26e2311cda0f7472ff5831e20d78eb4ef9286465698095713ab9e2cc937e5e"
+        },
+        {
+          "project": "B",
+          "sha256": "1a79f3e05464e0fc0f2dcd737a8425bd923ab6818f97f7d9b88be7e7f0a26fe1"
+        }
+      ]
+    },
+    {
+      "path": "samples/labels.yaml",
+      "status": "unchanged",
+      "sha256": "326b80081d17f948a971f22f33312ca963fb87908b044bc1937b153b73dee489",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "326b80081d17f948a971f22f33312ca963fb87908b044bc1937b153b73dee489"
+        }
+      ]
+    },
+    {
+      "path": "samples/sample_menu_1.png",
+      "status": "unchanged",
+      "sha256": "edf72b503147d5f720ddc1a717f26ef641223c7eae5025f26caf8615c25bfa45",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "edf72b503147d5f720ddc1a717f26ef641223c7eae5025f26caf8615c25bfa45"
+        }
+      ]
+    },
+    {
+      "path": "samples/sample_menu_2.png",
+      "status": "unchanged",
+      "sha256": "cb8fddea79e7e69b760bfaa85b2a4c327013b03e937b2d15f86170b5a4f407c1",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "cb8fddea79e7e69b760bfaa85b2a4c327013b03e937b2d15f86170b5a4f407c1"
+        }
+      ]
+    },
+    {
+      "path": "samples/sample_menu_3.jpg",
+      "status": "unchanged",
+      "sha256": "570df01aebff33da8742543e4ee7713ba7aa9c7ff950ee34e82f04bbe2282051",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "570df01aebff33da8742543e4ee7713ba7aa9c7ff950ee34e82f04bbe2282051"
+        }
+      ]
+    },
+    {
+      "path": "src/__init__.py",
+      "status": "unchanged",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "src/config/__init__.py",
+      "status": "unchanged",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "src/config/paths.py",
+      "status": "added",
+      "sha256": "6e3ec97fc3bd29dafe3c67ad9bc3b2a25ee9e762782d9772aa43467d104de6d0",
+      "originals": []
+    },
+    {
+      "path": "src/config/settings.py",
+      "status": "modified",
+      "sha256": "4f465f3dd6f6c3b51a797887a8bc4435b38d834335e01b16627531416987a737",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "5d58198cd8a95faba836324960c99cd1af3ac8c0e976989df910b91d26462f21"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/README.md",
+      "status": "unchanged",
+      "sha256": "756a6ef035fdebfa15324093504d852e06ddc04229350050f2bcf88fb25e74e9",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "756a6ef035fdebfa15324093504d852e06ddc04229350050f2bcf88fb25e74e9"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/__init__.py",
+      "status": "unchanged",
+      "sha256": "43cc2a928de02577c6ceb3ef04c2e51716454efb753766a69ea7f032543b135e",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "43cc2a928de02577c6ceb3ef04c2e51716454efb753766a69ea7f032543b135e"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/adapters.py",
+      "status": "modified",
+      "sha256": "74c5989f90fc1357bf4ade0c8e41fdca5219c4fcb983f195b7d46c5c8d8b5cc3",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "eb0c8136aef8226c58cad65a903507151794b370eefb4a62636f5124a375d23d"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/interface.py",
+      "status": "modified",
+      "sha256": "5bb7e0b0de9d1435fcd0e5bf6c157c87c686ccda079df4d0be4fdc215e35cca5",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "62f3b4f2556bdabd4b0375683ce87b7937ba289c52f808bd53c68793d5f56fb8"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/menu_catalog.py",
+      "status": "unchanged",
+      "sha256": "9eceb54ac0ce5ac5efc181c0fd5f1b91bcabdd3109d00d0c79963a40c8e2d34a",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "9eceb54ac0ce5ac5efc181c0fd5f1b91bcabdd3109d00d0c79963a40c8e2d34a"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/node/__init__.py",
+      "status": "unchanged",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/node/common.py",
+      "status": "unchanged",
+      "sha256": "beaa1b37ca94b284f379456505d95406a3b7f122b7e7ae066db00638db1549fd",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "beaa1b37ca94b284f379456505d95406a3b7f122b7e7ae066db00638db1549fd"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/node/fallback_node.py",
+      "status": "unchanged",
+      "sha256": "f848386fd179a1c5b4dbb3b82a5bbf6fe0a7ee2fd6977efec7c889235a710bf6",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "f848386fd179a1c5b4dbb3b82a5bbf6fe0a7ee2fd6977efec7c889235a710bf6"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/node/order_node.py",
+      "status": "modified",
+      "sha256": "632a03418c2cb89390626a9cbc4c691d2b0a76930195eeb423e98203e756b260",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "a9a22d3bcd161a64bd979c436ca0c3c635986afbb0c95a33077f2748d59c2afe"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/node/vision_node.py",
+      "status": "modified",
+      "sha256": "1913ee10fbf690ce866e8c3fe1f17a580a691981f99146bf46b69e0e860b96f5",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "a10326e69c7240732f0b178ef32024c37d653926709a7c82162076a392d2d120"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/services.py",
+      "status": "unchanged",
+      "sha256": "bf7052e61c0a24771f30752d37a8aae32c917635b383698eed5e63c498c0d5f6",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "bf7052e61c0a24771f30752d37a8aae32c917635b383698eed5e63c498c0d5f6"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/state.py",
+      "status": "modified",
+      "sha256": "23bb10934b3efd60cd3242ec7d1f62e525248ea53a8e7d093064682d4c023210",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "2e5af9c102422d61d98903566ebc318e2f69abb7d04e39fa3b55d4046e3b66f9"
+        }
+      ]
+    },
+    {
+      "path": "src/graph/workflow.py",
+      "status": "modified",
+      "sha256": "a58446f51fa9ecf48bfa07e5973ff1bd1b283a7178b9c0bfba343f52677c1f10",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "612d5acd3ed97a3778ecae97db5b9d951a37912373aacb06c20a9ce9d8cd0b0e"
+        }
+      ]
+    },
+    {
+      "path": "src/integration/__init__.py",
+      "status": "added",
+      "sha256": "b3d7e69e38245d41ffeccdf36324d06e892fab8011019503cead125a2dd64312",
+      "originals": []
+    },
+    {
+      "path": "src/integration/chat.py",
+      "status": "added",
+      "sha256": "328d7e1fc1c19ab1a43417846e72d6c2136dbba128f6cba2e861bea37ff2c4d9",
+      "originals": []
+    },
+    {
+      "path": "src/integration/languages.py",
+      "status": "added",
+      "sha256": "e2bffb1e0dbb3bb756af87e850f421ef174db8bc15dc7d2bc60d850fe9f08400",
+      "originals": []
+    },
+    {
+      "path": "src/integration/safety.py",
+      "status": "added",
+      "sha256": "cf0832736323590b533463ae7a58870ccc9a172296500e14fa1e81a4fc2fdfc4",
+      "originals": []
+    },
+    {
+      "path": "src/integration/vision.py",
+      "status": "added",
+      "sha256": "64074bbd42e64873ee65bbb4c1f91ba33c3b8b775016f15452ec585bb5769cb9",
+      "originals": []
+    },
+    {
+      "path": "src/langgraph_core/__init__.py",
+      "status": "unchanged",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "src/langgraph_core/check.py",
+      "status": "unchanged",
+      "sha256": "a45ebbb14dcaa9cd27e6e715736cb77223940234d83c10a9ccd5c307c0218c50",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "a45ebbb14dcaa9cd27e6e715736cb77223940234d83c10a9ccd5c307c0218c50"
+        }
+      ]
+    },
+    {
+      "path": "src/langgraph_core/data.py",
+      "status": "modified",
+      "sha256": "8f4b72370a807c5fab68b0a9a4a176177fd790262a9b57b257c6e3578f8eb727",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "635fe0d2362baa286687ff8a7863b42625f172a94bc3c9b6d3a9e1b5972f0190"
+        }
+      ]
+    },
+    {
+      "path": "src/langgraph_core/graph.py",
+      "status": "modified",
+      "sha256": "db8f4fceb7c5028f4e138a6f0650250d951bdf7e196aa9ea71aebec834a1393c",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "9821746cde2087329488ce15be743b4ff24121ce0b2009b26c397af9a71feedb"
+        }
+      ]
+    },
+    {
+      "path": "src/langgraph_core/i18n.py",
+      "status": "modified",
+      "sha256": "8ace71fbf25d5084451af81ee978ebb4d7d86815450e146ba35008563a3767ca",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "4c32524c0f51c355efbd2c7ce5938aef133ff3cf1da1429e9763634dee9fed65"
+        }
+      ]
+    },
+    {
+      "path": "src/langgraph_core/llm.py",
+      "status": "unchanged",
+      "sha256": "05581d58ff67cb9b4bc76d897c463ce49dddd43bbcc02f5b0e0ceea5116f5489",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "05581d58ff67cb9b4bc76d897c463ce49dddd43bbcc02f5b0e0ceea5116f5489"
+        }
+      ]
+    },
+    {
+      "path": "src/langgraph_core/prompts.py",
+      "status": "unchanged",
+      "sha256": "10570cfc16635ff34c722cf39270d947a3dececd9714547ba14b4a3ff02745dc",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "10570cfc16635ff34c722cf39270d947a3dececd9714547ba14b4a3ff02745dc"
+        }
+      ]
+    },
+    {
+      "path": "src/langgraph_core/retriever.py",
+      "status": "modified",
+      "sha256": "66575a5be259fd80e3a2baa2352a4cc4de99ce868971dc3958d7b9fb7c930e34",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "b835a72653ae73e292057bb99daa0389fc5214f3cc1b0d84d2b7fc409c8b2ea2"
+        }
+      ]
+    },
+    {
+      "path": "src/langgraph_core/verify.py",
+      "status": "unchanged",
+      "sha256": "f7949be01215843eba9299b7c27546f3659edd6a8e6f829fd4e231e3dad90e80",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "f7949be01215843eba9299b7c27546f3659edd6a8e6f829fd4e231e3dad90e80"
+        }
+      ]
+    },
+    {
+      "path": "src/main.py",
+      "status": "unchanged",
+      "sha256": "9db70024691b5cda49352c12418163306132b30871473d7baf0d65035ecb44df",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "9db70024691b5cda49352c12418163306132b30871473d7baf0d65035ecb44df"
+        }
+      ]
+    },
+    {
+      "path": "src/ordering/__init__.py",
+      "status": "unchanged",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "src/ordering/common.py",
+      "status": "unchanged",
+      "sha256": "3efec9bfc04bc509cc907a41b6629b34bdbe5760bd56beb5beb69f929f253331",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "3efec9bfc04bc509cc907a41b6629b34bdbe5760bd56beb5beb69f929f253331"
+        }
+      ]
+    },
+    {
+      "path": "src/ordering/schemas.py",
+      "status": "unchanged",
+      "sha256": "c4e070b01c7c4425337de82eef3e46bc308ebde583992dbf7509333e01b5f822",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "c4e070b01c7c4425337de82eef3e46bc308ebde583992dbf7509333e01b5f822"
+        }
+      ]
+    },
+    {
+      "path": "src/ordering/templates.py",
+      "status": "unchanged",
+      "sha256": "6587c1ce27a176873647f7ea668cb6f214a23c1c2a5e0868e14d5b264e24b6be",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "6587c1ce27a176873647f7ea668cb6f214a23c1c2a5e0868e14d5b264e24b6be"
+        }
+      ]
+    },
+    {
+      "path": "src/prompts/__init__.py",
+      "status": "unchanged",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "src/vision/__init__.py",
+      "status": "unchanged",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "src/vision/adapter.py",
+      "status": "modified",
+      "sha256": "8f320825ddbd7c30f360048859be86415ed574c8e71916e342a4483bcc5d841b",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "d83bc009c8cef90657dcebea0eefa756f9b7ac68118b7802637b43a1ae3749f3"
+        }
+      ]
+    },
+    {
+      "path": "src/vision/schemas.py",
+      "status": "unchanged",
+      "sha256": "7ccae59bede9b4d946d825ed04a3803a6c99785086d78de3ed53aff0ccec405c",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "7ccae59bede9b4d946d825ed04a3803a6c99785086d78de3ed53aff0ccec405c"
+        }
+      ]
+    },
+    {
+      "path": "tests/__init__.py",
+      "status": "unchanged",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "tests/conftest.py",
+      "status": "modified",
+      "sha256": "58481e35f5c770b5bd8f4899f5c5da3cf0f5ce8fc7e55216b58152e6e45a55c4",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "9008521e94387dccfff18e2e7c174e6f97dbb63fd97624d641f17f3d820eb998"
+        },
+        {
+          "project": "B",
+          "sha256": "142ae172ad992534ab520d8258c2e20906ad3f24aa22c3d61b23365b982c5bb7"
+        }
+      ]
+    },
+    {
+      "path": "tests/js/run_screen.js",
+      "status": "unchanged",
+      "sha256": "ac14442c83584c925f9dc0d8ebdae33f100ba1d9ec21df82c6dc2e966e305321",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "ac14442c83584c925f9dc0d8ebdae33f100ba1d9ec21df82c6dc2e966e305321"
+        }
+      ]
+    },
+    {
+      "path": "tests/langgraph_unit.py",
+      "status": "unchanged",
+      "sha256": "1aadacddc9c55aaa370d63fb6ae3d43811b55acd038c02ae3bab9b38adb844e9",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "1aadacddc9c55aaa370d63fb6ae3d43811b55acd038c02ae3bab9b38adb844e9"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_catalog_matcher.py",
+      "status": "unchanged",
+      "sha256": "4ad494e6897de2379618e3aa526b344750f29b9c3309421dbdc0137d5b252689",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "4ad494e6897de2379618e3aa526b344750f29b9c3309421dbdc0137d5b252689"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_cli_app_eval.py",
+      "status": "modified",
+      "sha256": "8ae20c92603d537078e34a4b9e6093f7aaa2a596fdb703580afc9bfc8914881c",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "907d0fcb824e60e23c70c4de17dc4dd5c124133b1b9fb552024c85aecadf3ed5"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_config.py",
+      "status": "modified",
+      "sha256": "a974ece3caf8303e61de0b4f50605ad109dce0e80a7b820883374410e188c417",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "a5a88326efc27be1498294daba05ed304ed2ecd220e4e2683222448e5b76f706"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_index.py",
+      "status": "unchanged",
+      "sha256": "489c53e191e3331e40f4ead2d0acf109a4cde2028f27280bcb86cdae82614c67",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "489c53e191e3331e40f4ead2d0acf109a4cde2028f27280bcb86cdae82614c67"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_integration.py",
+      "status": "added",
+      "sha256": "809a710e3137f4a5014d7a8449be78571c91af76642beef1fc420dd492f9f821",
+      "originals": []
+    },
+    {
+      "path": "tests/test_langgraph_core.py",
+      "status": "unchanged",
+      "sha256": "9b9b5b2d62bd29f131dbafe33471bb089b33b9e9094649a876691d53e62e1387",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "9b9b5b2d62bd29f131dbafe33471bb089b33b9e9094649a876691d53e62e1387"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_live.py",
+      "status": "modified",
+      "sha256": "4b1494e6df467bb6d4aeb511108cb45ecb4c6779bc56eb2ce05227b1e85f97d5",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "bd01ce2bf5498c28697ec481e7b17001cfe3892d689f0a772e3f4a51f5b4bb9e"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_normalize.py",
+      "status": "unchanged",
+      "sha256": "825de69dc461728d3feebbf24057fb6aa59f0fc74422952339601de6e5e25e43",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "825de69dc461728d3feebbf24057fb6aa59f0fc74422952339601de6e5e25e43"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_photos.py",
+      "status": "unchanged",
+      "sha256": "4513feb979ec0ee3a8e8af6bab4d831c569d2ece5a07b7be2c5447f3f6e769d1",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "4513feb979ec0ee3a8e8af6bab4d831c569d2ece5a07b7be2c5447f3f6e769d1"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_pipeline_handoff.py",
+      "status": "unchanged",
+      "sha256": "a45a5ceb131162c140fa653cdef26f3bf8fb86f19a861c06745f618fc6acd9b0",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "a45a5ceb131162c140fa653cdef26f3bf8fb86f19a861c06745f618fc6acd9b0"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_rag_pipeline.py",
+      "status": "unchanged",
+      "sha256": "8e5aa1867fe3fb36a32bebdc6cad95b603af1ef207525814b8b8ad4de8c2ff15",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "8e5aa1867fe3fb36a32bebdc6cad95b603af1ef207525814b8b8ad4de8c2ff15"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_reader_layout_image.py",
+      "status": "unchanged",
+      "sha256": "23879659685c140d47f900861cde1b5548445b93e28e36fc74f480c2f9766b68",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "23879659685c140d47f900861cde1b5548445b93e28e36fc74f480c2f9766b68"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_real_data.py",
+      "status": "modified",
+      "sha256": "32732eb944b6ace72297c8c39f8bd93e9f7f81d19fee387f932ff1b6f8163f4c",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "1db11b52a00212a7222f593c5c711eacb6ed409cc2e2d6c9887cdc094eafc7f7"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_screen_logic.py",
+      "status": "unchanged",
+      "sha256": "cd1e6283ade1ba4b9246fe738a5481a6c6dd2bfa0be3ebb6ac3d423690db4f27",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "cd1e6283ade1ba4b9246fe738a5481a6c6dd2bfa0be3ebb6ac3d423690db4f27"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_server.py",
+      "status": "modified",
+      "sha256": "9ae6db45fbcdbce1f8a910913e03cc70531fbd51e17e01056390f30b57504cdb",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "0fbfc955b8708af591c7493b591394f0be5b33762c23445ad49782ead348e784"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_service.py",
+      "status": "modified",
+      "sha256": "520bca3e7c4d010355304d375fdbb535fbb178563bf921d5ed9e5ff1e9189420",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "bec75855f1b00b4e75848450f91650c94f424ec67b84467833c5b8f9c55835ef"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_web.py",
+      "status": "unchanged",
+      "sha256": "4a8a6102613e8ae96298299de6b90a232da865424d2fbc49244c8ec234e41b58",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "4a8a6102613e8ae96298299de6b90a232da865424d2fbc49244c8ec234e41b58"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_workflow.py",
+      "status": "modified",
+      "sha256": "e3b0bdb7e154374fff3f4882a01ae10131cc750c95e82fd78a3dfe0a72af4221",
+      "originals": [
+        {
+          "project": "A",
+          "sha256": "6e124ed58c3f792fbc904b7711ac74a1e175d5862555e7a93570a43878290468"
+        }
+      ]
+    },
+    {
+      "path": "tools/build_web.py",
+      "status": "unchanged",
+      "sha256": "78598f88c21550c0452921172461c3ec5edf09afb0371c3b82af737686859b2f",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "78598f88c21550c0452921172461c3ec5edf09afb0371c3b82af737686859b2f"
+        }
+      ]
+    },
+    {
+      "path": "tools/check_web.py",
+      "status": "unchanged",
+      "sha256": "90970a483ab92de4327115479c29c88360ca091698f77c49b4d04c1a619a1a4c",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "90970a483ab92de4327115479c29c88360ca091698f77c49b4d04c1a619a1a4c"
+        }
+      ]
+    },
+    {
+      "path": "tools/fetch_dish_photos.py",
+      "status": "unchanged",
+      "sha256": "2d2a8ede8f8f9475edcd71e46368a0010c388600eb1da32a83ecf4b8db8367e9",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "2d2a8ede8f8f9475edcd71e46368a0010c388600eb1da32a83ecf4b8db8367e9"
+        }
+      ]
+    },
+    {
+      "path": "tools/holdout_check.py",
+      "status": "unchanged",
+      "sha256": "2f899a0ee86c91ca8fe99d3f7bb3b17ed86bb2cbd7f40179c26984ca13ee7833",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "2f899a0ee86c91ca8fe99d3f7bb3b17ed86bb2cbd7f40179c26984ca13ee7833"
+        }
+      ]
+    },
+    {
+      "path": "tools/make_sample_menus.py",
+      "status": "unchanged",
+      "sha256": "e8d050d82b36b7b86e91f45341d949b6ba262f716f1232fc76bebd0b4f862200",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "e8d050d82b36b7b86e91f45341d949b6ba262f716f1232fc76bebd0b4f862200"
+        }
+      ]
+    },
+    {
+      "path": "web/index.html",
+      "status": "modified",
+      "sha256": "ede3c0c69093167b66f971fb367a800cad3f6cfa61b7a3036186e30105a7ddd4",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "42eb40659f11091f3c49f93c5684794bd47a4cfc899edcc713fe85ab35bc97eb"
+        }
+      ]
+    },
+    {
+      "path": "web/photos/my/PUT_PHOTOS_HERE.txt",
+      "status": "unchanged",
+      "sha256": "780465ec78009832ac9d02044dc01a0445588e9b3b7df0093ef8bd4df005dc39",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "780465ec78009832ac9d02044dc01a0445588e9b3b7df0093ef8bd4df005dc39"
+        }
+      ]
+    },
+    {
+      "path": "web/src/app.js",
+      "status": "modified",
+      "sha256": "9345412ebb9126f3c91261773fadd0885ae4deb4a519fc69692cbb772ab36e8a",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "3be8cc6bea30bb2af9fdcd418ae2dbbb8f5a87bad62ee207195c1b883e7a62c8"
+        }
+      ]
+    },
+    {
+      "path": "web/src/hosts.webp",
+      "status": "unchanged",
+      "sha256": "85eb63ea573315810b29c2dc49d2beff7ffe1bd65f6e3865ef59cd92a9a00d0f",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "85eb63ea573315810b29c2dc49d2beff7ffe1bd65f6e3865ef59cd92a9a00d0f"
+        }
+      ]
+    },
+    {
+      "path": "web/src/i18n/en.json",
+      "status": "unchanged",
+      "sha256": "0e6dd35e1a40a1d434ec1965ec2964b9d212bc4bf2db35423dba47746048b78c",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "0e6dd35e1a40a1d434ec1965ec2964b9d212bc4bf2db35423dba47746048b78c"
+        }
+      ]
+    },
+    {
+      "path": "web/src/i18n/id.json",
+      "status": "unchanged",
+      "sha256": "eb74f71f8061111b270275fe077d3f6ba74bb60d2f013c52b5133bd7fb658329",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "eb74f71f8061111b270275fe077d3f6ba74bb60d2f013c52b5133bd7fb658329"
+        }
+      ]
+    },
+    {
+      "path": "web/src/i18n/ja.json",
+      "status": "unchanged",
+      "sha256": "18ac4ceef40ed0bd35f4af6c33eb23893b7cfc5189397acd31ed497054627bad",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "18ac4ceef40ed0bd35f4af6c33eb23893b7cfc5189397acd31ed497054627bad"
+        }
+      ]
+    },
+    {
+      "path": "web/src/i18n/ko.json",
+      "status": "unchanged",
+      "sha256": "d8c5a586c2e4638d97517c72760d7d55501462458be60159c6d69f8c2aa6de3e",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "d8c5a586c2e4638d97517c72760d7d55501462458be60159c6d69f8c2aa6de3e"
+        }
+      ]
+    },
+    {
+      "path": "web/src/i18n/th.json",
+      "status": "unchanged",
+      "sha256": "611dcdec8aa411e00bca2dabc92c3fe995c7fe6ee8ae2b8f7a660394849ff0c9",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "611dcdec8aa411e00bca2dabc92c3fe995c7fe6ee8ae2b8f7a660394849ff0c9"
+        }
+      ]
+    },
+    {
+      "path": "web/src/i18n/vi.json",
+      "status": "unchanged",
+      "sha256": "f5ceac2a2a9a10c4471e58126b4b498220465d0b0f95806dff45ffc040b8499b",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "f5ceac2a2a9a10c4471e58126b4b498220465d0b0f95806dff45ffc040b8499b"
+        }
+      ]
+    },
+    {
+      "path": "web/src/i18n/zh-Hans.json",
+      "status": "unchanged",
+      "sha256": "c75c3ae9e24edef91f06407934a0e3b60d5b68411cbf3ce3ba459c45a6d719c6",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "c75c3ae9e24edef91f06407934a0e3b60d5b68411cbf3ce3ba459c45a6d719c6"
+        }
+      ]
+    },
+    {
+      "path": "web/src/i18n/zh-Hant.json",
+      "status": "unchanged",
+      "sha256": "09344765e2e9a52001f26e9bd29b10b1403eb5f98e83433ab7dcc456663000da",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "09344765e2e9a52001f26e9bd29b10b1403eb5f98e83433ab7dcc456663000da"
+        }
+      ]
+    },
+    {
+      "path": "web/src/photo_bibimbap.txt",
+      "status": "unchanged",
+      "sha256": "118d96bea7677afa75295aea6e8f3651ca8eda170263de92a641fd320400f1fa",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "118d96bea7677afa75295aea6e8f3651ca8eda170263de92a641fd320400f1fa"
+        }
+      ]
+    },
+    {
+      "path": "web/src/style.css",
+      "status": "unchanged",
+      "sha256": "4a8564f888f4f3a7cfe9feab7b292f79ca4e4020bb4705cf458a5e5d90c9ecf3",
+      "originals": [
+        {
+          "project": "B",
+          "sha256": "4a8564f888f4f3a7cfe9feab7b292f79ca4e4020bb4705cf458a5e5d90c9ecf3"
+        }
+      ]
+    }
+  ]
+}
