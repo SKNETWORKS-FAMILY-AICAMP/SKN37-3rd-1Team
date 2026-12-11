@@ -1,6 +1,6 @@
 # SKN37-3rd-1Team
 
-# TableMate AI
+# TableMate AI 🍲
 ## Vision · RAG · LangGraph 기반 다국어 한국 음식 메뉴 안내 서비스
 
 > **프로젝트 목적**  
@@ -29,7 +29,7 @@
 6. [테스트 계획 및 결과](#6-테스트-계획-및-결과)
 7. [안전성·보안 및 알려진 한계](#7-안전성보안-및-알려진-한계)
 8. [제출 문서 및 산출물](#8-제출-문서-및-산출물)
-
+9. [서비스 시연 영상](#9-서비스-시연-영상)
 ---
 
 ## 1. 프로젝트 개요
@@ -655,7 +655,11 @@ https://github.com/user-attachments/assets/2ec35649-eaee-4681-9c1b-ea2f6396d8f3
 
 
 
-https://github.com/user-attachments/assets/fd13ac8b-7783-4f1d-b246-0012d3295484
+
+
+https://github.com/user-attachments/assets/8068e4b1-7bf3-46ab-aac5-f3de5d8356b6
+
+
 
 
 
@@ -675,7 +679,11 @@ https://github.com/user-attachments/assets/fd13ac8b-7783-4f1d-b246-0012d3295484
 
 
 
-https://github.com/user-attachments/assets/72862d79-724a-4b90-bb29-89d6cf2f51dd
+
+
+https://github.com/user-attachments/assets/0c9a0b20-5cb2-40af-a18f-d868270c41ac
+
+
 
 
 ### 시연 영상 요약
